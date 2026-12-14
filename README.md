@@ -87,15 +87,6 @@ const mahri = {
                      └──────────────────────────┘
 ```
 
-Outside of engineering, I enjoy fitness, quiet mornings, minimalist spaces and the little rituals that make everyday life intentional.
-
----
-
-<div align="center">
-
-### Let's build something meaningful ♡
-
-*Curiosity in my mind. Discipline in my habits. Creativity in my code.*
 
 `while (alive) { learn(); build(); evolve(); }`
 
