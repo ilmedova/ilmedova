@@ -1,79 +1,104 @@
 <div align="center">
 
-# ૮ ˶ᵔ ᵕ ᵔ˶ ა Hi, I'm Mahri! 💖
+# ୨୧ Hi, I'm Mahri ୨୧
 
-### 🌸 `coding cute things one commit at a time` 🌸
+**Full-Stack Software Engineer · Technical Lead · Curious Mind**
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF69B4&center=true&vCenter=true&width=500&lines=Full-stack+developer+%F0%9F%92%BB;Anime+%2B+code+%2B+coffee+%3D+happiness+%E2%98%95;Making+kawaii+projects+%E2%9C%A8;Always+learning+new+things+%28%EF%BE%89%E2%97%95%E3%83%AE%E2%97%95%29%EF%BE%89*%3A%EF%BD%A5%EF%BE%9F%E2%9C%A7" alt="Typing SVG" />
+*Soft aesthetic. Strong architecture.*
+
+![Full Stack](https://img.shields.io/badge/Full%20Stack-F4DCE5?style=for-the-badge&logoColor=white)
+![System Design](https://img.shields.io/badge/System%20Design-E7DDF5?style=for-the-badge)
+![Technical Leadership](https://img.shields.io/badge/Technical%20Leadership-F1E5D8?style=for-the-badge)
+
+`☕ coffee` · `♡ clean code` · `✧ curious by nature`
 
 </div>
 
 ---
 
-## 🌷 About Me ໒꒰ྀི´ ˘ ` ꒱ྀིა
+### 01. A little about me 🌷
 
-💗 I’m a full-stack developer who loves building fun and adorable things  
-🌸 I enjoy anime, UI design, cozy games, and late-night coding sessions  
-☕ Powered by coffee, curiosity, and a tiny bit of chaos  
-🐾 Probably coding with a cat nearby hehe ~ (=^･ω･^=)
+I'm a full-stack software engineer and technical lead who enjoys turning complex problems into elegant, reliable software.
 
-> "stay soft, stay curious, and keep shipping" ✨
+My professional work focuses on mission-critical, data-intensive applications in financial services, where security, performance, scalability and reliability matter as much as the experience of the people using them.
 
----
+I love the intersection of analytical thinking and creativity — from designing backend architecture to refining the smallest details of a user interface.
 
-## 💻 Tech Stack (ﾉ◕ヮ◕)ﾉ*:･ﾟ✧
+```typescript
+const mahri = {
+  role: "Full-Stack Software Engineer & Technical Lead",
+  domain: "Financial Technology",
+  interests: [
+    "Scalable systems",
+    "Software architecture",
+    "Thoughtful user experiences",
+    "Beautiful, maintainable code"
+  ],
+  mindset: "Always a student, even when leading",
+  coffee: true,
+  aesthetic: "Cozy minimalism",
+  philosophy: "Make it work. Make it right. Make it beautiful."
+};
+```
 
-### 🌼 Languages
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+### 02. My engineering world 🖥️
 
-### 🎀 Frameworks & Tools
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+| Layer | What I care about |
+| :--- | :--- |
+| 🎀 Frontend | Responsive interfaces, accessibility & thoughtful UX |
+| ⚙️ Backend | API design, business logic & maintainability |
+| 🗄️ Data | Data-intensive applications, integrity & performance |
+| 🏛️ Architecture | Scalability, system design & reliability |
+| 🔐 Security | Secure engineering & responsible development |
+| 🌱 Leadership | Collaboration, technical direction & continuous improvement |
 
----
+<div align="center">
 
-## ✨ Current Vibes ₍^. .^₎⟆
+![Frontend](https://img.shields.io/badge/Frontend-F4DCE5?style=flat-square)
+![Backend](https://img.shields.io/badge/Backend-E7DDF5?style=flat-square)
+![APIs](https://img.shields.io/badge/APIs-F1E5D8?style=flat-square)
+![Databases](https://img.shields.io/badge/Databases-DDE8DF?style=flat-square)
+![Security](https://img.shields.io/badge/Security-EAD9E9?style=flat-square)
+![Architecture](https://img.shields.io/badge/Architecture-E4E7F2?style=flat-square)
 
-- 🔭 Building cute web apps and learning projects
-- 🌱 Learning more about clean UI, backend systems, and animations
-- 🎨 Making things that feel soft, playful, and fun to use
-- 🎮 Cozy gaming, sketching, and collecting inspiration
+</div>
 
----
+<!-- Optional: add badges for your actual programming languages, frameworks, databases and cloud tools here. -->
 
-## 🌐 Let’s Connect ヾ(•ω•`)o
+### 03. What I believe in ✧
 
-<p align="left">
-  <a href="https://github.com/yourusername"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/yourusername"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://twitter.com/yourusername"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" /></a>
-  <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
+- Clean code is a kindness to the next engineer.
+- Simplicity is a result of understanding, not a lack of complexity.
+- A beautiful interface deserves an equally beautiful architecture.
+- Security and reliability are design decisions, not afterthoughts.
+- Great engineers never stop being students.
 
----
+### 04. My cozy coding corner ☕
 
-## 💖 Fun Little Things (๑>ᴗ<๑)
+```text
+       .  *  .       ┌──────────────────────────┐
+    *       ♡        │   a little daily ritual  │
+       /\_/\         ├──────────────────────────┤
+      ( o.o )        │  01  brew some coffee    │
+       > ^ <         │  02  solve hard problems │
+                     │  03  write cleaner code  │
+      [ coffee ]     │  04  learn something new │
+                     │  05  repeat with love   │
+                     └──────────────────────────┘
+```
 
-- 🌸 Favorite aesthetic: pastel pink + soft UI
-- 🍓 Favorite bug fix reward: sweet snacks
-- 🐱 Debug partner: imaginary chibi cat
-- ✨ Motto: `make it cute, then make it work`
+Outside of engineering, I enjoy fitness, quiet mornings, minimalist spaces and the little rituals that make everyday life intentional.
 
 ---
 
 <div align="center">
 
-### ♡ Thanks for visiting my profile! ♡
+### Let's build something meaningful ♡
 
-`Have a lovely day~` 🌷💫  
-**(੭˃ᴗ˂)੭ bye bye ~**
+*Curiosity in my mind. Discipline in my habits. Creativity in my code.*
+
+`while (alive) { learn(); build(); evolve(); }`
+
+₊˚⊹♡ Thank you for visiting my little corner of the internet. ♡⊹˚₊
 
 </div>
