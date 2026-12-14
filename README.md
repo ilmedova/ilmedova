@@ -4,8 +4,6 @@
 
 **Full-Stack Software Engineer · Technical Lead · Curious Mind**
 
-*Soft aesthetic. Strong architecture.*
-
 ![Full Stack](https://img.shields.io/badge/Full%20Stack-F4DCE5?style=for-the-badge&logoColor=white)
 ![System Design](https://img.shields.io/badge/System%20Design-E7DDF5?style=for-the-badge)
 ![Technical Leadership](https://img.shields.io/badge/Technical%20Leadership-F1E5D8?style=for-the-badge)
